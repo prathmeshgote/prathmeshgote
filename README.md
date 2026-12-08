@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./assets/Frozen Eyes, Burning Rage ❄️👁️🔥.jpg" alt="Profile Banner" width="100%" height="190" />
-</div>
-
 ## 🌐 Socials
 
 <div align="center">
@@ -10,19 +6,25 @@
 <table>
 <tr>
 <td align="center" width="96">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+<a href="https://github.com/prathmeshgote" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+</a>
+<br>GitHub
+</td>
+<td align="center" width="96">
+<a href="https://linkedin.com/in/prathmeshgote" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
 </a>
 <br>LinkedIn
 </td>
 <td align="center" width="96">
-<a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+<a href="https://instagram.com/prathmeshgote" target="_blank">
 <img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
 </a>
 <br>Instagram
 </td>
 <td align="center" width="96">
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:prathmeshgote@example.com">
 <img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" />
 </a>
 <br>Email
@@ -30,11 +32,13 @@
 </tr>
 </table>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+<a href="https://github.com/prathmeshgote">
+<img src="https://komarev.com/ghpvc/?username=prathmeshgote&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Data+Analyst;SQL+%26+Python+Storyteller;BI+Dashboards+%26+Insights;Turning+Data+Into+Decisions+📊" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Data+Analyst;SQL+%26+Python+Storyteller;Power+BI+%26+Excel+Dashboards;Turning+Data+Into+Decisions+%F0%9F%93%8A" alt="Typing Animation" />
 
 </div>
 
@@ -44,16 +48,16 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="45%" style="vertical-align: middle;">
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Animated Gif" width="100%" />
+<td align="center" width="42%" style="vertical-align: middle;">
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Data Analytics Animation" width="100%" />
 </td>
-<td align="left" width="55%" style="vertical-align: middle; padding: 20px;">
-<h3>Hey there! I'm YOUR_NAME 👋</h3>
+<td align="left" width="58%" style="vertical-align: middle; padding: 20px;">
+<h3>Hey there! I'm Prathmesh Gote 👋</h3>
 <p>
-I am an analytical, detail-oriented <b>Data Analyst</b> passionate about turning messy, raw datasets into clear, actionable business insights. I work with <b>SQL, Python, Excel, and modern BI tools</b> to track KPIs, uncover trends, and support smarter product and operational decisions.
+I am an analytical, detail-oriented <b>Data Analyst</b> passionate about turning messy, raw datasets into clear, actionable business insights. I work with <b>SQL, Python, Excel, and Power BI</b> to track KPIs, uncover trends, and support smarter product and operational decisions.
 </p>
 <p>
-From writing complex queries and building automated ETL/data-cleaning workflows to designing intuitive, story-driven dashboards, I focus on accuracy, clarity, and measurable impact. Whether it is cohort analysis, funnel optimization, or forecasting, I enjoy finding the signal behind the noise.
+From writing complex queries and cleaning data to building interactive dashboards and visual reports, I focus on accuracy, clarity, and measurable impact. Whether it is cohort analysis, funnel tracking, or performance reporting, I enjoy finding the signal behind the noise.
 </p>
 <p>
 📊 Curious by nature, data-driven by habit, and always sharpening my analytical toolkit.
@@ -64,7 +68,7 @@ From writing complex queries and building automated ETL/data-cleaning workflows 
 
 </div>
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -86,9 +90,17 @@ From writing complex queries and building automated ETL/data-cleaning workflows 
 </tr>
 </table>
 
-### Data Wrangling & Analysis
+### BI, Spreadsheets & Analysis
 <table>
 <tr>
+<td align="center" width="96">
+<img src="https://img.icons8.com/color/96/power-bi.png" width="48" height="48" alt="Power BI" />
+<br>Power BI
+</td>
+<td align="center" width="96">
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="48" height="48" alt="Excel" />
+<br>Excel
+</td>
 <td align="center" width="96">
 <img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="Scikit-Learn" />
 <br>Stats & ML
@@ -100,7 +112,7 @@ From writing complex queries and building automated ETL/data-cleaning workflows 
 </tr>
 </table>
 
-### Databases & Warehousing
+### Databases
 <table>
 <tr>
 <td align="center" width="96">
@@ -142,16 +154,16 @@ From writing complex queries and building automated ETL/data-cleaning workflows 
 
 </div>
 
-## 📊 Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center">
-
-![](https://github-readme-stats.shion.dev/api?username=YOUR_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-
+<a href="https://github.com/prathmeshgote">
+<img src="https://github-readme-stats.shion.dev/api?username=prathmeshgote&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Prathmesh Gote GitHub Stats" />
+</a>
 </td>
 </tr>
 </table>
@@ -160,46 +172,49 @@ From writing complex queries and building automated ETL/data-cleaning workflows 
 <table>
 <tr>
 <td align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<a href="https://github.com/prathmeshgote">
+<img src="https://streak-stats.demolab.com?user=prathmeshgote&theme=tokyonight&hide_border=true" alt="Prathmesh Gote GitHub Streak" />
+</a>
 </td>
 </tr>
 </table>
 
+### Top Languages
 <table>
 <tr>
 <td align="center">
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=YOUR_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
+<a href="https://github.com/prathmeshgote">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=prathmeshgote&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+</a>
 </td>
 </tr>
 </table>
 
 </div>
 
-## Beyond Code
+## 🎯 Beyond Code
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center" width="25%">
-<img src="https://i.pinimg.com/736x/c5/21/64/c521649a9f031192248c9a779e8713a8.jpg" width="100" /><br>
+<img src="https://img.icons8.com/color/96/controller.png" width="56" height="56" alt="Gaming" /><br>
 <b>Gaming</b><br>
 Grinding Games
 </td>
 <td align="center" width="25%">
-<img src="https://i.pinimg.com/1200x/66/99/b1/6699b139e747aa41daec3ed40f8487f3.jpg" width="100" /><br>
+<img src="https://img.icons8.com/color/96/dj.png" width="56" height="56" alt="DJing" /><br>
 <b>DJing</b><br>
 Spinning at events
 </td>
 <td align="center" width="25%">
-<img src="https://i.pinimg.com/1200x/7a/8c/97/7a8c975740cd0a51f64585b306085571.jpg" width="100" /><br>
+<img src="https://img.icons8.com/color/96/cricket.png" width="56" height="56" alt="Cricket" /><br>
 <b>Cricket</b><br>
 Playing the game
 </td>
 <td align="center" width="25%">
-<img src="https://i.pinimg.com/736x/96/d1/cc/96d1cc416bfc7a2a0a16feb235f1defa.jpg" width="100" /><br>
+<img src="https://img.icons8.com/color/96/code.png" width="56" height="56" alt="Side Projects" /><br>
 <b>Side Projects</b><br>
 Learning & building
 </td>
@@ -208,7 +223,7 @@ Learning & building
 
 </div>
 
-## ✍️ Quote & Traffic
+## ✍️ Quote & Activity
 
 <div align="center">
 
@@ -221,12 +236,15 @@ Learning & building
 </tr>
 </table>
 
-<a href="https://visitcount.itsvg.in">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_USERNAME&theme=tokyonight" />
+### Productive Time
+<table>
+<tr>
+<td align="center">
+<a href="https://github.com/prathmeshgote">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prathmeshgote&theme=tokyonight" alt="Productive Time" />
 </a>
+</td>
+</tr>
+</table>
 
-</div>
-
-<div align="center">
-  <img src="./assets/d9916e068eb164b2e7c916fa5ea620cc.jpg" alt="Profile Banner" width="100%" height="150" />
 </div>

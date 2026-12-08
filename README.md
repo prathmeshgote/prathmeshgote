@@ -1,127 +1,232 @@
-# 👋 Hey, I'm Prathmesh Gote!
+<div align="center">
+  <img src="./assets/Frozen Eyes, Burning Rage ❄️👁️🔥.jpg" alt="Profile Banner" width="100%" height="190" />
+</div>
 
-::: {align="center"}
-`<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst+📊;Python+%7C+SQL+%7C+Excel;Power+BI+%7C+Pandas+%7C+NumPy;Turning+Data+Into+Insights+🚀" />`{=html}
+## 🌐 Socials
 
-`<br/>`{=html}
+<div align="center">
 
-**Aspiring Data Analyst \| CSE Graduate \| Data Enthusiast**
+### Connect With Me
+<table>
+<tr>
+<td align="center" width="96">
+<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
+</a>
+<br>LinkedIn
+</td>
+<td align="center" width="96">
+<a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+<img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
+</a>
+<br>Instagram
+</td>
+<td align="center" width="96">
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" />
+</a>
+<br>Email
+</td>
+</tr>
+</table>
 
-`<a href="https://github.com/prathmeshgote">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-PrathmeshGote-181717?style=for-the-badge&logo=github" alt="GitHub" />`{=html}
-`</a>`{=html}
-:::
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
-------------------------------------------------------------------------
+<br><br>
 
-## 👨‍💻 About Me
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Data+Analyst;SQL+%26+Python+Storyteller;BI+Dashboards+%26+Insights;Turning+Data+Into+Decisions+📊" />
 
-Hello! I'm **Prathmesh Gote**, a Computer Science Engineering graduate
-passionate about Data Analytics and exploring the power of data.
+</div>
 
--   🎓 B.E. Graduate in Computer Science Engineering.
--   📊 Aspiring Data Analyst.
--   🐍 Learning and working with Python.
--   🗄️ Practicing SQL and database management.
--   📈 Exploring Power BI and data visualization.
--   📑 Developing Excel skills for data analysis.
--   🚀 Interested in transforming raw data into meaningful insights.
--   🌱 Continuously learning and building practical projects.
+## 👤 About Me
 
-**My Goal:** To become a skilled Data Analyst by learning, practicing,
-and working on real-world data projects.
+<div align="center">
 
-------------------------------------------------------------------------
+<table width="100%">
+<tr>
+<td align="center" width="45%" style="vertical-align: middle;">
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Animated Gif" width="100%" />
+</td>
+<td align="left" width="55%" style="vertical-align: middle; padding: 20px;">
+<h3>Hey there! I'm YOUR_NAME 👋</h3>
+<p>
+I am an analytical, detail-oriented <b>Data Analyst</b> passionate about turning messy, raw datasets into clear, actionable business insights. I work with <b>SQL, Python, Excel, and modern BI tools</b> to track KPIs, uncover trends, and support smarter product and operational decisions.
+</p>
+<p>
+From writing complex queries and building automated ETL/data-cleaning workflows to designing intuitive, story-driven dashboards, I focus on accuracy, clarity, and measurable impact. Whether it is cohort analysis, funnel optimization, or forecasting, I enjoy finding the signal behind the noise.
+</p>
+<p>
+📊 Curious by nature, data-driven by habit, and always sharpening my analytical toolkit.
+</p>
+</td>
+</tr>
+</table>
 
-## 🛠️ Tech Stack & Skills
+</div>
 
-::: {align="center"}
-### Programming Language
+## Tech Stack
 
-`<img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" />`{=html}
+<div align="center">
 
-### Data Analysis & Visualization
+### Languages & Querying
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
+<br>Python
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL" />
+<br>SQL
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=r" width="48" height="48" alt="R" />
+<br>R
+</td>
+</tr>
+</table>
 
-`<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />`{=html}
-`<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />`{=html}
-`<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />`{=html}
-`<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />`{=html}
+### Data Wrangling & Analysis
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="Scikit-Learn" />
+<br>Stats & ML
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=jupyter" width="48" height="48" alt="Jupyter" />
+<br>Jupyter
+</td>
+</tr>
+</table>
 
-### Database
+### Databases & Warehousing
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
+<br>PostgreSQL
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+<br>MySQL
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
+<br>MongoDB
+</td>
+</tr>
+</table>
 
-`<img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL" />`{=html}
+### Tools & Workflow
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
+<br>Git
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
+<br>GitHub
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
+<br>Linux
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
+<br>VS Code
+</td>
+</tr>
+</table>
 
-### Tools & Platforms
+</div>
 
-`<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" height="55" alt="Git, GitHub, VS Code and Jupyter" />`{=html}
-:::
+## 📊 Analytics
 
-------------------------------------------------------------------------
+<div align="center">
 
-## 📂 My Projects
+<table>
+<tr>
+<td align="center">
 
-I'm continuously working on practical projects to improve my Data
-Analytics skills.
+![](https://github-readme-stats.shion.dev/api?username=YOUR_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 
--   📊 **Excel Projects** -- Data cleaning, formulas, and dashboards.
--   🗄️ **SQL Projects** -- Queries, joins, aggregations, and data
-    analysis.
--   🐍 **Python Projects** -- Data analysis using Pandas and NumPy.
--   📈 **Power BI Projects** -- Interactive dashboards and data
-    visualization.
+</td>
+</tr>
+</table>
 
-Explore my repositories:
+### Contribution Streak
+<table>
+<tr>
+<td align="center">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+</tr>
+</table>
 
-::: {align="center"}
-`<a href="https://github.com/prathmeshgote?tab=repositories">`{=html}
-`<img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github" alt="Explore my repositories" />`{=html}
-`</a>`{=html}
-:::
+<table>
+<tr>
+<td align="center">
 
-------------------------------------------------------------------------
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=YOUR_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 📊 GitHub Analytics
+</td>
+</tr>
+</table>
 
-::: {align="center"}
-`<img src="https://github-readme-stats.vercel.app/api?username=prathmeshgote&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub statistics" />`{=html}
+</div>
 
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmeshgote&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top languages" />`{=html}
+## Beyond Code
 
-`<br/>`{=html}
+<div align="center">
 
-`<img src="https://streak-stats.demolab.com?user=prathmeshgote&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />`{=html}
-:::
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://i.pinimg.com/736x/c5/21/64/c521649a9f031192248c9a779e8713a8.jpg" width="100" /><br>
+<b>Gaming</b><br>
+Grinding Games
+</td>
+<td align="center" width="25%">
+<img src="https://i.pinimg.com/1200x/66/99/b1/6699b139e747aa41daec3ed40f8487f3.jpg" width="100" /><br>
+<b>DJing</b><br>
+Spinning at events
+</td>
+<td align="center" width="25%">
+<img src="https://i.pinimg.com/1200x/7a/8c/97/7a8c975740cd0a51f64585b306085571.jpg" width="100" /><br>
+<b>Cricket</b><br>
+Playing the game
+</td>
+<td align="center" width="25%">
+<img src="https://i.pinimg.com/736x/96/d1/cc/96d1cc416bfc7a2a0a16feb235f1defa.jpg" width="100" /><br>
+<b>Side Projects</b><br>
+Learning & building
+</td>
+</tr>
+</table>
 
-------------------------------------------------------------------------
+</div>
 
-## 🌐 Connect With Me
+## ✍️ Quote & Traffic
 
-::: {align="center"}
-`<a href="https://github.com/prathmeshgote">`{=html}
-`<img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" />`{=html}
-`</a>`{=html}
+<div align="center">
 
-`<br/>`{=html}
+### Dev Quote
+<table>
+<tr>
+<td align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</td>
+</tr>
+</table>
 
-**GitHub:** [@prathmeshgote](https://github.com/prathmeshgote)
-:::
+<a href="https://visitcount.itsvg.in">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_USERNAME&theme=tokyonight" />
+</a>
 
-------------------------------------------------------------------------
+</div>
 
-## 💡 My Learning Philosophy
-
-::: {align="center"}
-*"Without data, you're just another person with an opinion."*
-
-**Learn 📚 \| Practice 💻 \| Analyze 📊 \| Grow 🚀**
-:::
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-`<img src="https://komarev.com/ghpvc/?username=prathmeshgote&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />`{=html}
-
-### Thanks for visiting my profile! 😊
-
-**Let's connect and grow together in the world of Data Analytics.**
-:::
+<div align="center">
+  <img src="./assets/d9916e068eb164b2e7c916fa5ea620cc.jpg" alt="Profile Banner" width="100%" height="150" />
+</div>

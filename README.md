@@ -154,97 +154,10 @@ From writing complex queries and cleaning data to building interactive dashboard
 
 </div>
 
-## 📊 GitHub Analytics
 
-<div align="center">
 
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/prathmeshgote">
-<img src="https://github-readme-stats.shion.dev/api?username=prathmeshgote&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Prathmesh Gote GitHub Stats" />
-</a>
-</td>
-</tr>
-</table>
 
-### Contribution Streak
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/prathmeshgote">
-<img src="https://streak-stats.demolab.com?user=prathmeshgote&theme=tokyonight&hide_border=true" alt="Prathmesh Gote GitHub Streak" />
-</a>
-</td>
-</tr>
-</table>
 
-### Top Languages
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/prathmeshgote">
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=prathmeshgote&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</a>
-</td>
-</tr>
-</table>
 
-</div>
-
-## 🎯 Beyond Code
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/color/96/controller.png" width="56" height="56" alt="Gaming" /><br>
-<b>Gaming</b><br>
-Grinding Games
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/color/96/dj.png" width="56" height="56" alt="DJing" /><br>
-<b>DJing</b><br>
-Spinning at events
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/color/96/cricket.png" width="56" height="56" alt="Cricket" /><br>
-<b>Cricket</b><br>
-Playing the game
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/color/96/code.png" width="56" height="56" alt="Side Projects" /><br>
-<b>Side Projects</b><br>
-Learning & building
-</td>
-</tr>
-</table>
-
-</div>
-
-## ✍️ Quote & Activity
-
-<div align="center">
-
-### Dev Quote
-<table>
-<tr>
-<td align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</td>
-</tr>
-</table>
-
-### Productive Time
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/prathmeshgote">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prathmeshgote&theme=tokyonight" alt="Productive Time" />
-</a>
-</td>
-</tr>
-</table>
 
 </div>
